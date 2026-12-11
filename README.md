@@ -117,7 +117,7 @@ conversion, or a `%` at the end of the string.
 
 ### Use of AI
 
-Claude (by Anthropic) was used for:
+Was used for:
 
 - reviewing the source code and Makefile;
 - suggesting final checks and topics to prepare for the defense;
